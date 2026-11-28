@@ -2,7 +2,7 @@
     "id": "kaleidoscope",
     "name": "Kaleidoscope",
     "author": "SirHartley & Pixel Rice Bowl",
-    "version": "1.0.e",
+    "version": "1.0.f",
     "description": "Adds visual variety to the planets of the sector.",
     "gameVersion": "0.98.5a-RC6",
     "jars":["jars/kaleidoscope.jar"],
